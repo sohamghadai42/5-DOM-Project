@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: black;
+  overflow: hidden;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid white;
+  background-color: black;
+}
+main .cursor {
+  height: 30px;
+  width: 30px;
+  background-color: white;
+  border-radius: 50px;
+  position: absolute;
+  mix-blend-mode: difference;
+}
+main h1 {
+  color: white;
+  font-family: "Arial", sans-serif;
+  font-size: 7rem;
+}/*# sourceMappingURL=style.css.map */
